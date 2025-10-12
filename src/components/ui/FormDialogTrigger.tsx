@@ -101,25 +101,25 @@ export function FormDialogTrigger({
 }: FormDialogTriggerProps) {
 	const { openDialog } = useFormDialog();
 
-	const handleClick = async (e: React.MouseEvent<HTMLButtonElement>) => {
+	const handleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
 		// 移除按鈕焦點，避免 aria-hidden 警告
 		const button = e.currentTarget;
 		if (button) {
 			button.blur();
 		}
 
-		// 觸發 confetti 效果
+		// ✅ 立即開啟 Dialog（不等待 confetti）
+		openDialog();
+
+		// ✅ confetti 並行執行，不阻塞 Dialog 開啟
 		if (confettiEffect) {
 			const config = confettiConfigs[confettiEffect];
 			if (typeof config === "function") {
-				await config();
+				config();
 			} else {
-				await confetti(config);
+				confetti(config);
 			}
 		}
-
-		// 開啟 Dialog
-		openDialog();
 	};
 
 	return (
