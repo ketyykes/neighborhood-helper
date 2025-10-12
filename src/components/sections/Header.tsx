@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Container from "@/components/ui/Container";
-import { FormDialog } from "@/components/ui/FormDialog";
+import { FormDialogTrigger } from "@/components/ui/FormDialogTrigger";
 import MobileMenu from "@/components/ui/MobileMenu";
 import { NAV_ITEMS } from "@/lib/constants";
 
@@ -52,7 +52,7 @@ const Header = () => {
 								</Link>
 							))}
 						</div>
-						<FormDialog
+						<FormDialogTrigger
 							triggerText="立即分享"
 							variant="default"
 							size="lg"

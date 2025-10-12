@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Work_Sans } from "next/font/google";
 import "./globals.css";
+import { FormDialogProvider } from "@/contexts/FormDialogContext";
+import { FormDialogContent } from "@/components/ui/FormDialog";
 
 const workSans = Work_Sans({
   variable: "--font-work-sans",
@@ -21,7 +23,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className={`${workSans.variable} antialiased`}>
-        {children}
+        <FormDialogProvider>
+          {children}
+          <FormDialogContent />
+        </FormDialogProvider>
       </body>
     </html>
   );

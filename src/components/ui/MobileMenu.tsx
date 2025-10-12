@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { FormDialog } from "@/components/ui/FormDialog";
+import { FormDialogTrigger } from "@/components/ui/FormDialogTrigger";
 import { NAV_ITEMS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
@@ -98,7 +98,7 @@ const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
 
 						{/* CTA 按鈕 */}
 						<div className="p-4 border-t border-[#E5E8EB]">
-							<FormDialog
+							<FormDialogTrigger
 								triggerText="立即分享"
 								variant="default"
 								size="lg"

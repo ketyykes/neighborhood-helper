@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FormDialog } from "@/components/ui/FormDialog";
+import { FormDialogTrigger } from "@/components/ui/FormDialogTrigger";
 import { TextAnimate } from "@/components/ui/text-animate";
 import { HERO } from "@/lib/constants";
 
@@ -40,7 +40,7 @@ const Hero = () => {
 					</TextAnimate>
 				</div>
 				<div className="flex justify-center">
-					<FormDialog
+					<FormDialogTrigger
 						triggerText={HERO.cta}
 						variant="default"
 						size="lg"

@@ -1,7 +1,7 @@
 import Container from "@/components/ui/Container";
 import Section from "@/components/ui/Section";
 import { Card, CardContent } from "@/components/ui/card";
-import { FormDialog } from "@/components/ui/FormDialog";
+import { FormDialogTrigger } from "@/components/ui/FormDialogTrigger";
 import { GP_METHODS, GP_NOTE, GP_PS } from "@/lib/constants";
 
 const HowToEarnGP = () => {
@@ -91,7 +91,7 @@ const HowToEarnGP = () => {
 
 						{/* 表單按鈕 */}
 						<div className="flex justify-center pt-2">
-							<FormDialog
+							<FormDialogTrigger
 								triggerText="填寫表單，累積 GP"
 								variant="default"
 								size="lg"

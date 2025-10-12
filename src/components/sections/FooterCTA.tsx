@@ -1,5 +1,5 @@
 import Container from "@/components/ui/Container";
-import { FormDialog } from "@/components/ui/FormDialog";
+import { FormDialogTrigger } from "@/components/ui/FormDialogTrigger";
 import { FOOTER_CTA } from "@/lib/constants";
 
 const FooterCTA = () => {
@@ -13,7 +13,7 @@ const FooterCTA = () => {
 						</h2>
 					</div>
 					<div className="flex justify-center">
-						<FormDialog
+						<FormDialogTrigger
 							triggerText={FOOTER_CTA.cta}
 							variant="default"
 							size="lg"
