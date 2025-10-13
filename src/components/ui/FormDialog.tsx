@@ -136,7 +136,7 @@ export function FormDialogContent() {
 	return (
 		<Dialog open={open} onOpenChange={setOpen}>
 			<DialogContent
-				className="w-[95vw] sm:max-w-4xl "
+				className="w-[95vw] sm:max-w-4xl p-1 md:p-6"
 				onOpenAutoFocus={(e) => {
 					// 防止自動聚焦到 iframe，避免 aria-hidden 警告
 					e.preventDefault();
@@ -152,7 +152,7 @@ export function FormDialogContent() {
 				</DialogHeader>
 
 				{/* iframe 容器 - 相對定位 */}
-				<div className="relative flex-1 px-6 pb-6 overflow-hidden h-[80dvh] sm:h-[70dvh] md:h-[75dvh]">
+				<div className="relative flex-1 px-1 pb-1 md:px-6 md:pb-6 overflow-hidden h-[80dvh] sm:h-[70dvh] md:h-[75dvh]">
 					{/* 載入中骨架屏 */}
 					{loadingState === "loading" && (
 						<div className="absolute inset-0 space-y-4 p-4 bg-background">
