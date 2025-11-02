@@ -3,6 +3,7 @@ import { Work_Sans } from "next/font/google";
 import "./globals.css";
 import { FormDialogProvider } from "@/contexts/FormDialogContext";
 import { FormDialogContent } from "@/components/ui/FormDialog";
+import { generateSEOMetadata } from "@/lib/metadata";
 
 const workSans = Work_Sans({
   variable: "--font-work-sans",
@@ -10,10 +11,7 @@ const workSans = Work_Sans({
   weight: ["400", "500", "700", "900"],
 });
 
-export const metadata: Metadata = {
-  title: "Nosy Neighbors Mutual Aid Association",
-  description: "Build Stronger Communities, Share and Create Together",
-};
+export const metadata: Metadata = generateSEOMetadata();
 
 export default function RootLayout({
   children,
@@ -21,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="zh-TW" className="scroll-smooth">
       <body className={`${workSans.variable} antialiased`}>
         <FormDialogProvider>
           {children}
