@@ -63,6 +63,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://neighborhood-helper.pages.dev',
   },
+  verification: {
+    google: '168pWDy3A4F1O86c0gtwiqtTvzWnHthWFx44rYpVxnA',
+  },
 };
 
 export default function RootLayout({
